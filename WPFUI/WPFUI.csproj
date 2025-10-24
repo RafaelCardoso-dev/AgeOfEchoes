@@ -1,0 +1,45 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <UseWPF>true</UseWPF>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <None Remove="Farmhouse.png" />
+    <None Remove="Images\ArmorClass.png" />
+    <None Remove="Images\Attack.png" />
+    <None Remove="Images\Icon\Coord.png" />
+    <None Remove="Images\Locations\Dungeons.png" />
+    <None Remove="Images\Locations\House.jpg" />
+    <None Remove="Images\Player.png" />
+    <None Remove="Images\Spear.png" />
+    <None Remove="Images\Status.png" />
+    <None Remove="Images\Sword.png" />
+    <None Remove="Images\UI\UI.png" />
+    <None Remove="Nome do Personagem %2830 x 25 cm%29 %2830 x 25 cm%29 %282%29.png" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\Engine\Engine.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Resource Include="Farmhouse.png" />
+    <Resource Include="Images\ArmorClass.png" />
+    <Resource Include="Images\Attack.png" />
+    <Resource Include="Images\Icon\Coord.png" />
+    <Resource Include="Images\Locations\Dungeons.png" />
+    <Resource Include="Images\Locations\House.jpg" />
+    <Resource Include="Images\Player.png" />
+    <Resource Include="Images\Spear.png" />
+    <Resource Include="Images\Status.png" />
+    <Resource Include="Images\Sword.png" />
+    <Resource Include="Images\UI\UI.png" />
+    <Resource Include="Nome do Personagem (30 x 25 cm) (30 x 25 cm) (2).png" />
+  </ItemGroup>
+
+</Project>
